@@ -1,0 +1,16 @@
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\bin\Debug\net10.0\OOPSessionTwoAssignment.exe
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\bin\Debug\net10.0\OOPSessionTwoAssignment.deps.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\bin\Debug\net10.0\OOPSessionTwoAssignment.runtimeconfig.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\bin\Debug\net10.0\OOPSessionTwoAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\bin\Debug\net10.0\OOPSessionTwoAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.AssemblyInfoInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.AssemblyInfo.cs
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.sourcelink.json
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\refint\OOPSessionTwoAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessionTwoAssignment.genruntimeconfig.cache
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\ref\OOPSessionTwoAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\OOPSessionTwoAssignment\obj\Debug\net10.0\OOPSessi.16DB3DEC.Up2Date
